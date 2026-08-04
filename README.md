@@ -12,7 +12,7 @@ Building scalable data pipelines and modern cloud data platforms
 
 ## 🚀 About Me
 
-- Data Engineer with 3+ years of experience
+- Data Engineer with 2+ years of experience
 - Experienced in Azure, Databricks and Microsoft Fabric
 - Building scalable ETL/ELT data pipelines
 - Working with Delta Lake and Medallion Architecture
@@ -64,5 +64,5 @@ End-to-end Microsoft Fabric data platform:
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** Add your LinkedIn link
-- **Email:** Add your professional email
+- **LinkedIn:** https://www.linkedin.com/in/patel-shivam-data/
+- **Email:** shivampatel1807.uk@gmail.com

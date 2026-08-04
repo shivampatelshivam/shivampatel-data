@@ -24,6 +24,7 @@ Building scalable data pipelines and modern cloud data platforms
 
 ## 🛠️ Tech Stack
 
+PYTHON
 - **Languages:** Python, PySpark and SQL
 - **Platforms:** Azure, Databricks and Microsoft Fabric
 - **Data Engineering:** ETL/ELT, Delta Lake and Lakehouse

@@ -24,13 +24,17 @@ Building scalable data pipelines and modern cloud data platforms
 
 ## 🛠️ Tech Stack
 
-PYTHON
-- **Languages:** Python, PySpark and SQL
-- **Platforms:** Azure, Databricks and Microsoft Fabric
-- **Data Engineering:** ETL/ELT, Delta Lake and Lakehouse
-- **Architecture:** Medallion and Kimball Dimensional Modelling
-- **DevOps:** GitHub, Azure DevOps and CI/CD
-- **Governance:** Microsoft Purview and Unity Catalog
+<p align="left">
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-D32F2F?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
+  <img src="https://img.shields.io/badge/PYSPARK-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" alt="PySpark"/>
+  <img src="https://img.shields.io/badge/AZURE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/DELTA_LAKE-0089D6?style=for-the-badge&logo=delta&logoColor=white" alt="Delta Lake"/>
+  <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
 
 ---
 
